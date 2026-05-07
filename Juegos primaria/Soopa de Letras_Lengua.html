@@ -2,13 +2,13 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Sopa de Letras - Lengua</title>
+<title>Sopa de Letras - Matemáticas</title>
 
 <style>
 body{
     font-family: Arial, sans-serif;
     text-align:center;
-    background: linear-gradient(to right, #a18cd1, #fbc2eb);
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
     color:#333;
 }
 
@@ -39,7 +39,7 @@ h1{
 }
 
 .seleccionada{
-    background:#6c5ce7;
+    background:#0984e3;
     color:white;
 }
 
@@ -57,7 +57,7 @@ button{
     padding:10px 20px;
     border:none;
     border-radius:10px;
-    background:#6c5ce7;
+    background:#0984e3;
     color:white;
     font-size:16px;
     cursor:pointer;
@@ -74,15 +74,15 @@ button{
 
 <body>
 
-<h1>📚 Sopa de Letras - Lengua</h1>
+<h1>📐 Sopa de Letras - Matemáticas</h1>
 
-<p>Encuentra las palabras escondidas relacionadas con lengua.</p>
+<p>Encuentra las palabras escondidas relacionadas con matemáticas.</p>
 
 <div id="sopa"></div>
 
 <div id="palabras">
     <h3>Palabras a encontrar:</h3>
-    <p>SUSTANTIVO - VERBO - VOCAL - CUENTO</p>
+    <p>SUMA - RESTA - MULTIPLICAR - DIVISION</p>
 </div>
 
 <button onclick="verificar()">Verificar</button>
@@ -91,26 +91,28 @@ button{
 
 <div style="margin:30px; padding:15px; background:#ffffffaa; border-radius:10px; max-width:600px; margin-left:auto; margin-right:auto;">
   <h2>¿Para qué sirve este juego?</h2>
+
   <p>
-    Esta sopa de letras de lengua está diseñada para ayudar a estudiantes de primaria a aprender vocabulario y conceptos básicos del español de una manera divertida e interactiva.
+    Esta sopa de letras de matemáticas está diseñada para ayudar a estudiantes de primaria a practicar y reforzar conceptos básicos matemáticos de una manera divertida e interactiva.
   </p>
+
   <p>
-    Además, fortalece la concentración, la observación y el aprendizaje mediante el juego.
+    A través de la búsqueda de palabras, los niños pueden aprender operaciones matemáticas importantes como suma, resta, multiplicación y división, mientras desarrollan su concentración y memoria.
   </p>
 </div>
 
 <script>
 const letras = [
-['S','U','S','T','A','N','T','I','V','O'],
-['A','B','C','D','E','F','G','H','I','J'],
-['V','E','R','B','O','K','L','M','N','Ñ'],
-['O','P','Q','R','S','T','U','V','W','X'],
-['C','U','E','N','T','O','Y','Z','A','B'],
-['C','D','E','F','G','H','I','J','K','L'],
-['V','O','C','A','L','M','N','O','P','Q'],
-['R','S','T','U','V','W','X','Y','Z','A'],
-['B','C','D','E','F','G','H','I','J','K'],
-['L','M','N','Ñ','O','P','Q','R','S','T']
+['S','U','M','A','A','B','C','D','E','F'],
+['G','H','I','J','K','L','M','N','O','P'],
+['R','E','S','T','A','Q','R','S','T','U'],
+['V','W','X','Y','Z','A','B','C','D','E'],
+['M','U','L','T','I','P','L','I','C','A'],
+['F','G','H','I','J','K','L','M','N','R'],
+['D','I','V','I','S','I','O','N','O','S'],
+['P','Q','R','S','T','U','V','W','X','Y'],
+['Z','A','B','C','D','E','F','G','H','I'],
+['J','K','L','M','N','O','P','Q','R','S']
 ];
 
 const sopa = document.getElementById("sopa");
@@ -139,7 +141,7 @@ function verificar(){
         });
 
         document.getElementById("resultado").innerHTML =
-        "✅ ¡Muy bien! Encontraste palabras de lengua.";
+        "✅ ¡Muy bien! Encontraste palabras de matemáticas.";
     }else{
         document.getElementById("resultado").innerHTML =
         "❌ Selecciona algunas letras.";
@@ -149,3 +151,4 @@ function verificar(){
 
 </body>
 </html>
+
